@@ -79,6 +79,7 @@ La lista de equipamientos prohibidos deberá estar publicada y acompañada de un
 • Los cargadores estándar permitidos serán de 30 balas reales de capacidad.
 • Cada jugador podrá portar un máximo de 8 cargadores estándar de 30 balas.
 • El límite de 8 cargadores incluye el cargador colocado en el arma y los 7 restantes en el inventario.
+• Armas Cortas, Ejemplo: Glock18c, 31 rondas: 2 cargadores 1 en arma y otro en inventario, 17 rondas: 3 Cargadores 1 en arma 2 en el inventario.
 
 No se permitirá superar estas cantidades mediante el uso de cargadores adicionales en el inventario.`,
       },
