@@ -190,8 +190,9 @@ El cargador de tambor no autoriza a otros integrantes de la facción a utilizarl
 
 • M60.
 • M249 SAW.
-• CMR.
+• MCR.
 • PKM y Variantes.
+• Cualquier arma con tambor con mas de 100 tiros.
 
 Ambas armas estarán sujetas a las mismas restricciones establecidas en esta sección.
 Como regla general, las armas de tipo Minimi deberán utilizar
