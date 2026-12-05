@@ -52,8 +52,8 @@ En particular:
 Cualquier abuso de bugs podrá ser sancionado por la administración.`,
       },
       {
-        title: "Prohibición de minas",
-        content: `Queda estrictamente prohibido utilizar, colocar o transportar para su utilización minas antipersonales y minas antitanques dentro del servidor.
+        title: "Prohibición de minas y Carros Bomba",
+        content: `Queda estrictamente prohibido utilizar, colocar o transportar para su utilización minas antipersonales y minas antitanques dentro del servidor, así como la portación de C4 y uso de carros bomba.
 
 Esta prohibición aplica a todas las facciones y jugadores, sin excepciones.`,
       },
