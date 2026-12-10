@@ -345,6 +345,7 @@ Este armamento será exclusivo de los responsables de fuerzas especiales y es in
 • No se permitirá prolongar el arresto mediante traslados, cambios de ubicación o interrupciones artificiales.
 • Una vez cumplidos los 20 minutos, el jugador deberá ser liberado.
 • Ninguna facción podrá mantener a una persona detenida por más tiempo alegando que todavía se encuentra realizando un interrogatorio o procedimiento de rol.
+• Si el jugador no fue esposado y curado podrá defenderse.
 
 La administración podrá intervenir cuando se incumpla este límite.`,
       },
