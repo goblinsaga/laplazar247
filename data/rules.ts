@@ -288,12 +288,12 @@ El hecho de que el equipamiento se encuentre en el suelo no significa que haya d
 
   {
     id: "fuerzas-especiales",
-    title: "Fuerzas especiales",
+    title: "Fuerzas especiales y Brazo Armado",
     icon: "users",
     rules: [
       {
         title: "Límite de integrantes",
-        content: `Cada facción podrá tener un máximo de 6 integrantes en sus fuerzas especiales.
+        content: `Cada facción podrá tener un máximo de 6 integrantes en sus fuerzas especiales y brazo armado.
 No se permitirá superar este límite mediante cambios temporales de integrantes o la utilización de jugadores no registrados.
 Cada facción deberá mantener una lista oficial y actualizada con los nombres de sus 6 integrantes autorizados.
 
@@ -309,8 +309,15 @@ Los jugadores que no aparezcan en el registro no podrán reclamar autorización 
 No se permitirá utilizar camuflajes de otras facciones para obtener ventajas de identificación o confundir a otros jugadores.
 Los integrantes registrados de fuerzas especiales podrán utilizar:
 
-• Silenciadores.
-• Visión nocturna.
+• x3 Silenciadores.
+• x3 Visión nocturna.
+• Mira x1.5.
+
+Los integrantes registrados de brazo armado podrán utilizar:
+
+• x3 Silenciadores.
+• x3 Visión nocturna.
+• Mira x1.5.
 
 Estas autorizaciones no eliminan las restricciones generales de armamento, cargadores ni límites por facción.`,
       },
