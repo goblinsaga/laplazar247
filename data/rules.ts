@@ -288,7 +288,7 @@ El hecho de que el equipamiento se encuentre en el suelo no significa que haya d
 
   {
     id: "fuerzas-especiales",
-    title: "Fuerzas especiales y Brazo Armado",
+    title: "Fuerzas especiales, Brazo Armado y Jefes de Plaza",
     icon: "users",
     rules: [
       {
@@ -309,14 +309,20 @@ Los jugadores que no aparezcan en el registro no podrán reclamar autorización 
 No se permitirá utilizar camuflajes de otras facciones para obtener ventajas de identificación o confundir a otros jugadores.
 Los integrantes registrados de fuerzas especiales podrán utilizar:
 
-• x3 Silenciadores.
-• x3 Visión nocturna.
+• 2 Silenciadores.
+• x2 Visión nocturna.
 • Mira x1.5.
 
 Los integrantes registrados de brazo armado podrán utilizar:
 
-• x3 Silenciadores.
-• x3 Visión nocturna.
+• x2 Silenciadores.
+• x2 Visión nocturna.
+• Mira x1.5.
+
+Los integrantes registrados de jefe de plaza podrán utilizar:
+
+• x2 Silenciadores.
+• x2 Visión nocturna.
 • Mira x1.5.
 
 Estas autorizaciones no eliminan las restricciones generales de armamento, cargadores ni límites por facción.`,
@@ -422,6 +428,23 @@ CONDICIONES DE LA EXCEPCIÓN:
 La autorización se limitará exclusivamente a la base donde se encuentre retenido el mando.
 `,
       },
+      {
+  title: "Prohibición de estructuras ajenas a la base",
+  content: `IMPORTANTE:
+
+Queda estrictamente prohibido colocar, construir o utilizar estructuras vanilla o cualquier estructura que no pertenezca originalmente a la base o a su diseño autorizado.
+
+CONDICIONES:
+
+• No se permite colocar estructuras vanilla para ampliar, reforzar, bloquear o modificar las instalaciones de una base.
+• Toda estructura construida deberá formar parte de la infraestructura propia y autorizada de la base.
+• No se permite utilizar construcciones externas para crear posiciones defensivas, barreras, muros, torres o puntos de vigilancia adicionales.
+• Las estructuras que no correspondan a la base podrán ser consideradas construcciones ilegales y retiradas por la administración.
+• Esta prohibición aplica tanto a bases de facciones como a bases de organizaciones criminales.
+
+El incumplimiento de esta normativa podrá derivar en sanciones administrativas.
+`,
+},
     ],
   },
 
