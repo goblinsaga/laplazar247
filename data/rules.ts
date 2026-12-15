@@ -33,13 +33,21 @@ La información deberá obtenerse mediante los medios permitidos dentro del prop
       },
       {
         title: "Prohibición de atropellar",
-        content: `Queda prohibido utilizar cualquier tipo de vehículo para atropellar intencionalmente a otros jugadores, así como utilizar vehículos externos o ajenos a la propia facción u organización para realizar este tipo de acciones.
+        content: `Queda estrictamente prohibido utilizar cualquier tipo de vehículo para atropellar intencionalmente a otros jugadores, así como utilizar vehículos externos o ajenos a la propia facción u organización para realizar este tipo de acciones.
 
-También queda prohibido utilizar vehículos para embestir o impactar intencionalmente automóviles en los que se encuentren jugadores refugiándose, cubriéndose o protegiéndose, así como vehículos que se encuentren cerca de otros jugadores con la intención de causarles daño.
+Asimismo, queda prohibido embestir o impactar intencionalmente vehículos en los que haya jugadores refugiándose, cubriéndose o protegiéndose, así como utilizar automóviles cercanos a otros jugadores con la intención de causarles daño.
 
-Esta prohibición aplica tanto en situaciones de conflicto como fuera de ellas.
+Esta normativa aplica tanto durante situaciones de conflicto como fuera de ellas.
 
-Los accidentes involuntarios no serán considerados automáticamente una infracción; la administración podrá evaluar las circunstancias de cada caso.`,
+Los accidentes involuntarios no serán considerados automáticamente una infracción; la administración evaluará las circunstancias de cada caso.
+
+OBJETIVO Y CONSECUENCIAS:
+
+El propósito de esta normativa es preservar la calidad del rol, garantizar situaciones justas y evitar acciones que rompan la interpretación y el desarrollo de las escenas.
+
+En caso de incumplimiento, el rol o la situación afectada quedará anulada y la administración intervendrá para evaluar lo sucedido y determinar las medidas correspondientes.
+
+El objetivo es mantener el orden, el realismo y la continuidad del rol para todos los jugadores.`,
       },
       {
         title: "Prohibición de Bug Abuse",
