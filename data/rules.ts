@@ -33,11 +33,13 @@ La información deberá obtenerse mediante los medios permitidos dentro del prop
       },
       {
         title: "Prohibición de atropellar",
-        content: `Queda prohibido utilizar cualquier tipo de vehículo para atropellar intencionalmente a otros jugadores.
+        content: `Queda prohibido utilizar cualquier tipo de vehículo para atropellar intencionalmente a otros jugadores, así como utilizar vehículos externos o ajenos a la propia facción u organización para realizar este tipo de acciones.
+
+También queda prohibido utilizar vehículos para embestir o impactar intencionalmente automóviles en los que se encuentren jugadores refugiándose, cubriéndose o protegiéndose, así como vehículos que se encuentren cerca de otros jugadores con la intención de causarles daño.
 
 Esta prohibición aplica tanto en situaciones de conflicto como fuera de ellas.
 
-Los accidentes involuntarios no serán considerados automáticamente una infracción; la administración podrá evaluar las circunstancias.`,
+Los accidentes involuntarios no serán considerados automáticamente una infracción; la administración podrá evaluar las circunstancias de cada caso.`,
       },
       {
         title: "Prohibición de Bug Abuse",
