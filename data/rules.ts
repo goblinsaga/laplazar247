@@ -238,7 +238,7 @@ El incumplimiento de estas disposiciones podrá derivar en sanciones administrat
         content: `El líder principal podrá:
 
 • Utilizar 1 RPG.
-• Portar cargadores AP.
+• Portar cargadores 8 AP.
 • Utilizar mira 3x.
 • Utilizar silenciador.
 • Portar un máximo de 3 granadas.
@@ -254,6 +254,7 @@ Podrá portar hasta 7 cargadores de Barrett, contando el cargador colocado en el
 
 • Utilizar mira 3x.
 • Portar un máximo de 2 cargadores AP.
+• Portar un máximo de 5 cargadores Normales.
 • Portar un máximo de 2 granadas.
 
 No tendrá autorización automática para utilizar RPG.`,
@@ -264,6 +265,7 @@ No tendrá autorización automática para utilizar RPG.`,
 
 • Utilizar mira 3x.
 • Portar un máximo de 1 cargador AP.
+• Portar un máximo de 7 cargadores Normales.
 • Portar un máximo de 1 granada.
 
 No tendrá autorización automática para utilizar RPG.`,
